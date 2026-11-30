@@ -201,11 +201,13 @@ h1,h2,h3{margin:0;font-weight:400}
 .prg .row.talk::before{background:var(--orange)}
 .prg .row .t{display:block}
 .prg .row .n{display:block;margin-top:12px}
+.prg .row .prg-co{display:block;margin-top:4px;font-size:clamp(14px,1.05vw,16px);color:var(--mute);letter-spacing:var(--tr-s)}
 @media (max-width:900px){
   .prg > .rows{display:block;overflow:visible}
   .prg > .rows + .rows{margin-top:0}
-  .prg .row{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:12px;align-items:baseline;padding:13px 0 13px 30px}
+  .prg .row{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:12px;row-gap:0;align-items:baseline;padding:13px 0 13px 30px}
   .prg .row .n{margin-top:0}
+  .prg .row .prg-co{grid-column:2;margin-top:2px}
   .prg .row::after{left:5px;right:auto;width:1px;height:auto;top:0;bottom:0}
   .prg .row::before{top:19px}
   .prg > .rows:first-child > .row:first-child::after{top:24px}
@@ -758,16 +760,16 @@ body{font-kerning:normal;font-variant-ligatures:common-ligatures;text-rendering:
         <div class="rows">
           <div class="row"><span class="t">14:00</span><span class="n" data-t="pg.reg">Регистрация</span></div>
           <div class="row"><span class="t">15:00</span><span class="n" data-t="pg.open">Открытие — KENJI</span></div>
-          <div class="row talk"><span class="t">15:20</span><span class="n">Artem Kupriianenko</span></div>
-          <div class="row talk"><span class="t">15:55</span><span class="n">Vlad Sidorenko</span></div>
-          <div class="row talk"><span class="t">16:25</span><span class="n">Daniel Nagaets</span></div>
-          <div class="row talk"><span class="t">17:00</span><span class="n">Islambek Urazbaev</span></div>
+          <div class="row talk"><span class="t">15:20</span><span class="n">Artem Kupriianenko</span><span class="prg-co">OMEGA RENDER</span></div>
+          <div class="row talk"><span class="t">15:55</span><span class="n">Vlad Sidorenko</span><span class="prg-co">OMEGA RENDER</span></div>
+          <div class="row talk"><span class="t">16:25</span><span class="n">Daniel Nagaets</span><span class="prg-co">RENDER CAMP</span></div>
+          <div class="row talk"><span class="t">17:00</span><span class="n">Islambek Urazbaev</span><span class="prg-co">Bloom Arch Studio</span></div>
         </div>
         <div class="rows">
           <div class="row"><span class="t">17:30</span><span class="n" data-t="pg.cof">Кофе-брейк</span></div>
-          <div class="row talk"><span class="t">17:50</span><span class="n">Isfandiyor Juraboev</span></div>
-          <div class="row talk"><span class="t">18:25</span><span class="n">Wellington Franzao</span></div>
-          <div class="row talk"><span class="t">18:55</span><span class="n">Zach Bai</span></div>
+          <div class="row talk"><span class="t">17:50</span><span class="n">Isfandiyor Juraboev</span><span class="prg-co">PromptX</span></div>
+          <div class="row talk"><span class="t">18:25</span><span class="n">Wellington Franzao</span><span class="prg-co" data-t="pg.wf">Креативный директор</span></div>
+          <div class="row talk"><span class="t">18:55</span><span class="n">Zach Bai</span><span class="prg-co">D5 Render</span></div>
           <div class="row"><span class="t">19:25</span><span class="n" data-t="pg.panel">Панельная дискуссия</span></div>
         </div>
       </div>
@@ -1080,6 +1082,7 @@ body{font-kerning:normal;font-variant-ligatures:common-ligatures;text-rendering:
     'tbd': ['To be announced soon', 'Tez orada e’lon qilinadi'],
     'pg.reg': ['Registration', 'Ro‘yxatdan o‘tish'], 'pg.open': ['Opening — KENJI', 'Ochilish — KENJI'],
     'pg.cof': ['Coffee break', 'Kofe-breyk'], 'pg.panel': ['Panel discussion', 'Panel muhokama'],
+    'pg.wf': ['Creative Director', 'Kreativ direktor'],
     'df1.h': ['Opening', 'Forum ochilishi'], 'df1.p': ['The host welcomes guests and walks through the day’s programme.', 'Boshlovchi mehmonlarni kutib oladi va kun dasturi bilan tanishtiradi.'],
     'df2.h': ['Speaker talks', 'Spikerlar ma’ruzalari'], 'df2.p': ['How AI is changing the visualisation industry: what is happening now, what to expect next and how to use AI in your work today.', 'Sun’iy intellekt vizualizatsiya sohasini qanday o‘zgartirmoqda: bugungi holat, prognozlar va undan ishda bugunoq amaliy foydalanish.'],
     'df3.h': ['Coffee break', 'Kofe-breyk'], 'df3.p': ['Time to meet colleagues and ask the speakers your questions.', 'Hamkasblar bilan tanishish va spikerlarga savol berish uchun vaqt.'],
